@@ -1,0 +1,107 @@
+# Python Environment
+.venv
+venv/
+env/
+ENV/
+.env
+.envrc
+
+# Python Cache and Compiled Files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.so
+*.dll
+*.dylib
+
+# IDE and Editor Files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.spyderproject
+.spyproject
+.ropeproject
+
+# Distribution / Packaging
+dist/
+build/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+*.egg
+.Python
+
+# Testing and Coverage
+htmlcov/
+.coverage
+.coverage.*
+.tox/
+.nox/
+.pytest_cache/
+.cache/
+.hypothesis/
+nosetests.xml
+coverage.xml
+*.cover
+
+# Type Checking
+.mypy_cache/
+.pyre/
+.pytype/
+.dmypy.json
+dmypy.json
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Database Files
+*.sqlite3
+*.db
+*.sqlite
+
+# Logs and Debugging
+*.log
+logs/
+*.log.*
+
+# TTS Model Specific
+# Datasets and audio files
+data/
+datasets/
+audio/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.m4a
+!example.wav
+
+# Model checkpoints and outputs
+checkpoints/
+outputs/
+models/
+saved_models/
+runs/
+wandb/
+*.ckpt
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Generated files
+generated/
+samples/
+predictions/
+
+# Large files
+*.tar.gz
+*.zip
+*.7z
+*.rar
+
